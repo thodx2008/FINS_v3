@@ -1,0 +1,11 @@
+{
+  "positive": 2422,
+  "tf_with_positive": 353,
+  "target_with_positive": 783,
+  "unobserved": 1414399,
+  "positive_fraction": 0.0017094608281497804,
+  "source": "10.5281/zenodo.8192729, NTNU Curated field",
+  "trrust_pair_overlap": 0,
+  "trrust_pmids_excluded": 6561,
+  "retained_pmids": 2757
+}

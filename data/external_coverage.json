@@ -1,0 +1,17 @@
+{
+  "knocktf": {
+    "eligible_profiles": 264,
+    "eligible_tfs": 137,
+    "total_profiles": 907,
+    "mapped_genes": 2000
+  },
+  "htftarget": {
+    "mapped_records": 61297,
+    "mapped_tfs": 268,
+    "mapped_genes": 1785,
+    "tissue_labels": 8,
+    "supported_unobserved": 60104,
+    "sha256": "ad5d9d6e6099c7551cbf5a07bc53fd40635b0d339ae8df541effe720bcbfc655"
+  },
+  "units": 1565
+}

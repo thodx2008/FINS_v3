@@ -1,0 +1,245 @@
+[
+  {
+    "filename": "knockTF_expr.csv",
+    "source": "https://zenodo.org/records/7035528/files/knockTF_expr.csv?download=1",
+    "sha256": "a97264b92be783e84c974af5090ea4f8fd3c27c087aac5d44e45fa7fc4e22a80",
+    "bytes": 146086808,
+    "previous_sha256": "a97264b92be783e84c974af5090ea4f8fd3c27c087aac5d44e45fa7fc4e22a80",
+    "retrieved": "2026-12-14",
+    "updated_since_previous": false
+  },
+  {
+    "filename": "knockTF_meta.csv",
+    "source": "https://zenodo.org/records/7035528/files/knockTF_meta.csv?download=1",
+    "sha256": "4b27332cc9d84125dbea8120f52b559ebce946c0ae2a02310be23892dd9ed626",
+    "bytes": 144861,
+    "previous_sha256": "4b27332cc9d84125dbea8120f52b559ebce946c0ae2a02310be23892dd9ed626",
+    "retrieved": "2026-12-14",
+    "updated_since_previous": false
+  },
+  {
+    "filename": "htf_full.tsv",
+    "source": "https://guolab.wchscu.cn/static/hTFtarget/file_download/tf-target-infomation.txt",
+    "sha256": "ad5d9d6e6099c7551cbf5a07bc53fd40635b0d339ae8df541effe720bcbfc655",
+    "bytes": 56484612,
+    "previous_sha256": "ad5d9d6e6099c7551cbf5a07bc53fd40635b0d339ae8df541effe720bcbfc655",
+    "retrieved": "2026-12-14",
+    "updated_since_previous": false
+  },
+  {
+    "filename": "chip_CEBPA.tsv",
+    "source": "https://chip-atlas.dbcls.jp/data/hg38/target/CEBPA.1.tsv",
+    "sha256": "901e5baaa2b69ca846f293b9505aa2b042bd5c32a677ecdc400038a5691637d3",
+    "bytes": 2933214,
+    "previous_sha256": "0db943e2c2f9c436e5e9b9c137a99d4c7503ef89b19d12dd4e88a2cdec50ecc3",
+    "retrieved": "2026-12-14",
+    "updated_since_previous": true
+  },
+  {
+    "filename": "chip_NFKB1.tsv",
+    "source": "https://chip-atlas.dbcls.jp/data/hg38/target/NFKB1.1.tsv",
+    "sha256": "80c5131b893c171efec083fce3dda927fa4eb165e37cb7d645220382581d76a9",
+    "bytes": 878021,
+    "previous_sha256": "80c5131b893c171efec083fce3dda927fa4eb165e37cb7d645220382581d76a9",
+    "retrieved": "2026-12-14",
+    "updated_since_previous": false
+  },
+  {
+    "filename": "chip_ERG.tsv",
+    "source": "https://chip-atlas.dbcls.jp/data/hg38/target/ERG.1.tsv",
+    "sha256": "cf438e17b88f62756d564fb2cf885664cd79774e54f25ad8b8d6d607e9a5fd92",
+    "bytes": 5032607,
+    "previous_sha256": "fb1c1a0e779113f1f1dde4e24f60711922a3f428d39917c31f065ed72d0b259f",
+    "retrieved": "2026-12-14",
+    "updated_since_previous": true
+  },
+  {
+    "filename": "chip_POU2AF1.tsv",
+    "source": "https://chip-atlas.dbcls.jp/data/hg38/target/POU2AF1.1.tsv",
+    "sha256": "ef69ac88fa218f59713748da780f091325adf2166c81247f66e43e84be7e01ca",
+    "bytes": 602484,
+    "previous_sha256": "fbb6adb6c3f56159ce2103e8cfe0ad9e8d8772ae3ce8f298ef2f488d6ec74c03",
+    "retrieved": "2026-12-14",
+    "updated_since_previous": true
+  },
+  {
+    "filename": "chip_CUX1.tsv",
+    "source": "https://chip-atlas.dbcls.jp/data/hg38/target/CUX1.1.tsv",
+    "sha256": "15549434f70180439313b4a6d65ff8e9f764d16772bd4f38477fd0868184d13c",
+    "bytes": 276646,
+    "previous_sha256": "15549434f70180439313b4a6d65ff8e9f764d16772bd4f38477fd0868184d13c",
+    "retrieved": "2026-12-14",
+    "updated_since_previous": false
+  },
+  {
+    "filename": "chip_THRA.tsv",
+    "source": "https://chip-atlas.dbcls.jp/data/hg38/target/THRA.1.tsv",
+    "sha256": "b8bf4b9d723a5633fddb4828704bc07a2d94747095f379d1e1145e584b9b20c5",
+    "bytes": 510965,
+    "previous_sha256": "b8bf4b9d723a5633fddb4828704bc07a2d94747095f379d1e1145e584b9b20c5",
+    "retrieved": "2026-12-14",
+    "updated_since_previous": false
+  },
+  {
+    "filename": "chip_ELK4.tsv",
+    "source": "https://chip-atlas.dbcls.jp/data/hg38/target/ELK4.1.tsv",
+    "sha256": "c8fdeaeb030a3480889834b082a719c0c80c06fae12ab0b83b014d12e993f772",
+    "bytes": 155621,
+    "previous_sha256": "c8fdeaeb030a3480889834b082a719c0c80c06fae12ab0b83b014d12e993f772",
+    "retrieved": "2026-12-14",
+    "updated_since_previous": false
+  },
+  {
+    "filename": "chip_TWIST1.tsv",
+    "source": "https://chip-atlas.dbcls.jp/data/hg38/target/TWIST1.1.tsv",
+    "sha256": "845fbf1c4d656fdf930c0cf23a806b0843301bf2504183b0f8b63fd79d3bda38",
+    "bytes": 1350169,
+    "previous_sha256": "845fbf1c4d656fdf930c0cf23a806b0843301bf2504183b0f8b63fd79d3bda38",
+    "retrieved": "2026-12-14",
+    "updated_since_previous": false
+  },
+  {
+    "filename": "chip_HIRA.tsv",
+    "source": "https://chip-atlas.dbcls.jp/data/hg38/target/HIRA.1.tsv",
+    "sha256": "5d74ef0610dbc5b685d012c77ba19a42cd97f17739d4830b965f67973df339ee",
+    "bytes": 39534,
+    "previous_sha256": "5d74ef0610dbc5b685d012c77ba19a42cd97f17739d4830b965f67973df339ee",
+    "retrieved": "2026-12-14",
+    "updated_since_previous": false
+  },
+  {
+    "filename": "chip_MEF2C.tsv",
+    "source": "https://chip-atlas.dbcls.jp/data/hg38/target/MEF2C.1.tsv",
+    "sha256": "14225b19b2d4632d7e2ea95f207c9db7cf3caa8f60651d40b12b62a22ee483e7",
+    "bytes": 967425,
+    "previous_sha256": "6e20dc0acdb036a28e507b74083809f0b19438c63a76fdafa62cbf1bdd14cdd6",
+    "retrieved": "2026-12-14",
+    "updated_since_previous": true
+  },
+  {
+    "filename": "chip_LMO2.tsv",
+    "source": "https://chip-atlas.dbcls.jp/data/hg38/target/LMO2.1.tsv",
+    "sha256": "f0ca2ac58c169388add872e675d1c78546a6ecae1510a58b449f2e19381313e9",
+    "bytes": 440882,
+    "previous_sha256": "115ba7bc8e8fdc8ac0383c1d543de8c7f901273f8700fda2bf82b99adba8daaa",
+    "retrieved": "2026-12-14",
+    "updated_since_previous": true
+  },
+  {
+    "filename": "chip_GATA3.tsv",
+    "source": "https://chip-atlas.dbcls.jp/data/hg38/target/GATA3.1.tsv",
+    "sha256": "be8ef42aadfb20c08b75b47adf405e581d572fe11e95bd1ea501c9fa812a814a",
+    "bytes": 7815743,
+    "previous_sha256": "33ce2ba6e09f156432eaec129ef2124d2a2711f94d4c78208739a633bdc6816b",
+    "retrieved": "2026-12-14",
+    "updated_since_previous": true
+  },
+  {
+    "filename": "chip_VDR.tsv",
+    "source": "https://chip-atlas.dbcls.jp/data/hg38/target/VDR.1.tsv",
+    "sha256": "38c8a909f891042455b64a06abbebbb063a6e5fea17585672338af96400ac21d",
+    "bytes": 1785808,
+    "previous_sha256": "feec21996052d10766d47a8faedc76f0ecc0b7b95c3aeb02c1f4dffddf4c091e",
+    "retrieved": "2026-12-14",
+    "updated_since_previous": true
+  },
+  {
+    "filename": "chip_TP63.tsv",
+    "source": "https://chip-atlas.dbcls.jp/data/hg38/target/TP63.1.tsv",
+    "sha256": "760bd273d4cfd21557372542781f62ff1dd87bb74564ad3b0743cbc3a77abae6",
+    "bytes": 3699926,
+    "previous_sha256": "96da2e3818806fc512b81016b07fefa242d2b6327099559e08f7885beca8653d",
+    "retrieved": "2026-12-14",
+    "updated_since_previous": true
+  },
+  {
+    "filename": "chip_E2F1.tsv",
+    "source": "https://chip-atlas.dbcls.jp/data/hg38/target/E2F1.1.tsv",
+    "sha256": "f01f9d6d6f985d6eb575fbc616d83aef679de77542c1baa1385cbf58ac17e492",
+    "bytes": 3012002,
+    "previous_sha256": "81edf2d83aeb2a837e437bea6d4dd66340f2691360aceacdade7af897626cde4",
+    "retrieved": "2026-12-14",
+    "updated_since_previous": true
+  },
+  {
+    "filename": "chip_FOXP1.tsv",
+    "source": "https://chip-atlas.dbcls.jp/data/hg38/target/FOXP1.1.tsv",
+    "sha256": "277511a487cc6077202c99e21e36944c088a0a0941f631783c54e34f88b801c9",
+    "bytes": 1105916,
+    "previous_sha256": "277511a487cc6077202c99e21e36944c088a0a0941f631783c54e34f88b801c9",
+    "retrieved": "2026-12-14",
+    "updated_since_previous": false
+  },
+  {
+    "filename": "chip_NFATC1.tsv",
+    "source": "https://chip-atlas.dbcls.jp/data/hg38/target/NFATC1.1.tsv",
+    "sha256": "b5f142cbf3fa26255befeda0f14b5cd9bf03873056df2a803cf75cce843285da",
+    "bytes": 441341,
+    "previous_sha256": "b5f142cbf3fa26255befeda0f14b5cd9bf03873056df2a803cf75cce843285da",
+    "retrieved": "2026-12-14",
+    "updated_since_previous": false
+  },
+  {
+    "filename": "chip_OTX2.tsv",
+    "source": "https://chip-atlas.dbcls.jp/data/hg38/target/OTX2.1.tsv",
+    "sha256": "5eb24b3c56781fef0b0f0df3d0d256bf76fab6d5e6145ae3c9d398699a10f211",
+    "bytes": 943571,
+    "previous_sha256": "5eb24b3c56781fef0b0f0df3d0d256bf76fab6d5e6145ae3c9d398699a10f211",
+    "retrieved": "2026-12-14",
+    "updated_since_previous": false
+  },
+  {
+    "filename": "chip_NELFCD.tsv",
+    "source": "https://chip-atlas.dbcls.jp/data/hg38/target/NELFCD.1.tsv",
+    "sha256": "97f0772c1b1055bb1550667767eee6afba1d44f5dfc8e4d4e4b5ba91bf9b21b5",
+    "bytes": 2186671,
+    "previous_sha256": "b533b8c2aeb928dc8581a7931cabb8d4c3fae39e1d72ee1050d71c8243470948",
+    "retrieved": "2026-12-14",
+    "updated_since_previous": true
+  },
+  {
+    "filename": "chip_NOTCH3.tsv",
+    "source": "https://chip-atlas.dbcls.jp/data/hg38/target/NOTCH3.1.tsv",
+    "sha256": "e9388b86fdc5ee22dfcc86b41ab2337c3cb2ea9dd6295d9adb7c5a44c85f9392",
+    "bytes": 1610,
+    "previous_sha256": "e9388b86fdc5ee22dfcc86b41ab2337c3cb2ea9dd6295d9adb7c5a44c85f9392",
+    "retrieved": "2026-12-14",
+    "updated_since_previous": false
+  },
+  {
+    "filename": "chip_NONO.tsv",
+    "source": "https://chip-atlas.dbcls.jp/data/hg38/target/NONO.1.tsv",
+    "sha256": "2563047f7f1db16e945f0710ca9d6073cbcd4ebdc955880efac89a65285230a0",
+    "bytes": 727644,
+    "previous_sha256": "db315601ba73b2ecd8ea5a923e6bb6c1f74d09ea0862119f995f4e3c685b59a8",
+    "retrieved": "2026-12-14",
+    "updated_since_previous": true
+  },
+  {
+    "filename": "chip_CTBP1.tsv",
+    "source": "https://chip-atlas.dbcls.jp/data/hg38/target/CTBP1.1.tsv",
+    "sha256": "a76542d1dd86eef35663399e59e887609181ad2506c4a3bb053f957afa16f66d",
+    "bytes": 601588,
+    "previous_sha256": "a76542d1dd86eef35663399e59e887609181ad2506c4a3bb053f957afa16f66d",
+    "retrieved": "2026-12-14",
+    "updated_since_previous": false
+  },
+  {
+    "filename": "chip_MLX.tsv",
+    "source": "https://chip-atlas.dbcls.jp/data/hg38/target/MLX.1.tsv",
+    "sha256": "5d1e2e73e43c6593851c1a51366171c8fbbdda0b43bfe1a9596e788cc4f87dfd",
+    "bytes": 108785,
+    "previous_sha256": "5d1e2e73e43c6593851c1a51366171c8fbbdda0b43bfe1a9596e788cc4f87dfd",
+    "retrieved": "2026-12-14",
+    "updated_since_previous": false
+  },
+  {
+    "filename": "chip_ATF7.tsv",
+    "source": "https://chip-atlas.dbcls.jp/data/hg38/target/ATF7.1.tsv",
+    "sha256": "87be6ccb008a8f3f8a9cbfde7ff4c6b11504252c3f42a6914b6debf8b50abd24",
+    "bytes": 660565,
+    "previous_sha256": "87be6ccb008a8f3f8a9cbfde7ff4c6b11504252c3f42a6914b6debf8b50abd24",
+    "retrieved": "2026-12-14",
+    "updated_since_previous": false
+  }
+]
